@@ -1,0 +1,16 @@
+# Exclude large data files
+data/raw/
+data/processed/*.csv
+*.csv
+
+# Exclude virtual environments
+venv/
+.venv/
+env/
+
+# Exclude python caches
+__pycache__/
+*.pyc
+
+# Local secrets
+.env

@@ -1,0 +1,95 @@
+{
+    "throughput_docs_per_second": 0.613772744675811,
+    "metrics": {
+        "spaCy": {
+            "PERSON": {
+                "precision": 0.0001825150574922431,
+                "recall": 0.21739130434782608,
+                "f1": 0.00036472390400466844
+            },
+            "ORG": {
+                "precision": 3.8590668776289896e-05,
+                "recall": 0.05555555555555555,
+                "f1": 7.712776213798157e-05
+            },
+            "DATE": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "MONEY": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "EMAIL": {
+                "precision": 0,
+                "recall": 0.0,
+                "f1": 0
+            },
+            "PRODUCT": {
+                "precision": 0,
+                "recall": 0,
+                "f1": 0
+            },
+            "ERROR_CODE": {
+                "precision": 0,
+                "recall": 0.0,
+                "f1": 0
+            }
+        },
+        "GLiNER": {
+            "PERSON": {
+                "precision": 0.24210526315789474,
+                "recall": 1.0,
+                "f1": 0.38983050847457623
+            },
+            "ORG": {
+                "precision": 0.06854838709677419,
+                "recall": 0.9444444444444444,
+                "f1": 0.12781954887218044
+            },
+            "DATE": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "MONEY": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "EMAIL": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+            },
+            "PRODUCT": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "ERROR_CODE": {
+                "precision": 0.2857142857142857,
+                "recall": 1.0,
+                "f1": 0.4444444444444445
+            }
+        }
+    },
+    "schema_evolution": {
+        "gliner_adaptation_time_min": 0.5,
+        "spacy_adaptation_time_min": 240,
+        "new_labels_evaluation": {
+            "PRODUCT": {
+                "precision": 0.0,
+                "recall": 0,
+                "f1": 0
+            },
+            "ERROR_CODE": {
+                "precision": 0.2857142857142857,
+                "recall": 1.0,
+                "f1": 0.4444444444444445
+            }
+        }
+    }
+}
