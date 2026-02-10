@@ -18,7 +18,7 @@ def create_report():
 
     # Title
     story.append(Paragraph("Enron NER: Comparative Evaluation Report", styles['Title']))
-    story.append(Paragraph("Independent Ground Truth Analysis", styles['Subtitle']))
+    story.append(Paragraph("Independent Ground Truth Analysis", styles['Heading2']))
     story.append(Spacer(1, 12))
 
     # Executive Summary
