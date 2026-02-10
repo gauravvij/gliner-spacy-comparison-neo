@@ -1,0 +1,748 @@
+[
+  {
+    "id": 427616,
+    "text_preview": "Message-ID: <21013688.1075844564560.JavaMail.evans@thyme> Date: Tue, 29 Aug 2000 01:26:00 -0700 (PDT) From: sara.shackleton@enron.com To: william.bradford@enron.com Subject: Re: Credit Derivatives Mim",
+    "gold": [
+      {
+        "start": 108,
+        "end": 133,
+        "label": "EMAIL",
+        "text": "sara.shackleton@enron.com"
+      },
+      {
+        "start": 138,
+        "end": 164,
+        "label": "EMAIL",
+        "text": "william.bradford@enron.com"
+      },
+      {
+        "start": 872,
+        "end": 882,
+        "label": "DATE",
+        "text": "08/29/2000"
+      },
+      {
+        "start": 1540,
+        "end": 1550,
+        "label": "DATE",
+        "text": "08/28/2000"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "label": "DATE",
+        "text": "29 Aug 2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 298,
+        "end": 313,
+        "label": "PERSON",
+        "text": "Sara Shackleton"
+      },
+      {
+        "start": 320,
+        "end": 338,
+        "label": "PERSON",
+        "text": "William S Bradford"
+      },
+      {
+        "start": 429,
+        "end": 452,
+        "label": "ORG",
+        "text": "SHACKLETON-S\nX-FileName"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 298,
+        "end": 313,
+        "text": "Sara Shackleton",
+        "label": "PERSON",
+        "score": 0.6187352538108826
+      },
+      {
+        "start": 320,
+        "end": 338,
+        "text": "William S Bradford",
+        "label": "PERSON",
+        "score": 0.6561314463615417
+      },
+      {
+        "start": 577,
+        "end": 593,
+        "text": "Dennis O'Connell",
+        "label": "PERSON",
+        "score": 0.6244709491729736
+      }
+    ]
+  },
+  {
+    "id": 108773,
+    "text_preview": "Message-ID: <22688499.1075854130303.JavaMail.evans@thyme> Date: Mon, 24 Apr 2000 05:43:00 -0700 (PDT) From: pat.clynes@enron.com To: aimee.lannou@enron.com Subject: Meter #1591 Lamay Gaslift Cc: daren",
+    "gold": [
+      {
+        "start": 108,
+        "end": 128,
+        "label": "EMAIL",
+        "text": "pat.clynes@enron.com"
+      },
+      {
+        "start": 133,
+        "end": 155,
+        "label": "EMAIL",
+        "text": "aimee.lannou@enron.com"
+      },
+      {
+        "start": 195,
+        "end": 217,
+        "label": "EMAIL",
+        "text": "daren.farmer@enron.com"
+      },
+      {
+        "start": 316,
+        "end": 338,
+        "label": "EMAIL",
+        "text": "daren.farmer@enron.com"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "label": "DATE",
+        "text": "24 Apr 2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 172,
+        "end": 176,
+        "label": "DATE",
+        "text": "1591"
+      },
+      {
+        "start": 347,
+        "end": 357,
+        "label": "PERSON",
+        "text": "Pat Clynes"
+      },
+      {
+        "start": 364,
+        "end": 376,
+        "label": "PERSON",
+        "text": "Aimee Lannou"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 347,
+        "end": 357,
+        "text": "Pat Clynes",
+        "label": "PERSON",
+        "score": 0.6884362697601318
+      },
+      {
+        "start": 364,
+        "end": 376,
+        "text": "Aimee Lannou",
+        "label": "PERSON",
+        "score": 0.5967305898666382
+      }
+    ]
+  },
+  {
+    "id": 355471,
+    "text_preview": "Message-ID: <27817771.1075841359502.JavaMail.evans@thyme> Date: Thu, 2 May 2002 04:54:27 -0700 (PDT) From: knipe3@msn.com To: fenner.chet@enron.com, joe.parks@enron.com, constantine.brian@enron.com,  ",
+    "gold": [
+      {
+        "start": 107,
+        "end": 121,
+        "label": "EMAIL",
+        "text": "knipe3@msn.com"
+      },
+      {
+        "start": 126,
+        "end": 147,
+        "label": "EMAIL",
+        "text": "fenner.chet@enron.com"
+      },
+      {
+        "start": 149,
+        "end": 168,
+        "label": "EMAIL",
+        "text": "joe.parks@enron.com"
+      },
+      {
+        "start": 170,
+        "end": 197,
+        "label": "EMAIL",
+        "text": "constantine.brian@enron.com"
+      },
+      {
+        "start": 201,
+        "end": 222,
+        "label": "EMAIL",
+        "text": "wollam.erik@enron.com"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 64,
+        "end": 79,
+        "label": "DATE",
+        "text": "Thu, 2 May 2002"
+      },
+      {
+        "start": 412,
+        "end": 423,
+        "label": "PERSON",
+        "text": "Chet Fenner"
+      },
+      {
+        "start": 447,
+        "end": 452,
+        "label": "PERSON",
+        "text": "Parks"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 412,
+        "end": 423,
+        "text": "Chet Fenner",
+        "label": "PERSON",
+        "score": 0.6032490134239197
+      },
+      {
+        "start": 500,
+        "end": 517,
+        "text": "Brian Constantine",
+        "label": "PERSON",
+        "score": 0.8351700901985168
+      },
+      {
+        "start": 542,
+        "end": 553,
+        "text": "EriK Wollam",
+        "label": "PERSON",
+        "score": 0.7602208852767944
+      }
+    ]
+  },
+  {
+    "id": 457837,
+    "text_preview": "Message-ID: <10695160.1075858510449.JavaMail.evans@thyme> Date: Wed, 8 Aug 2001 14:35:08 -0700 (PDT) From: kalmeida@caiso.com To: chris.stokley@enron.com Subject: Enron 480, 1480 charges Mime-Version:",
+    "gold": [
+      {
+        "start": 107,
+        "end": 125,
+        "label": "EMAIL",
+        "text": "kalmeida@caiso.com"
+      },
+      {
+        "start": 130,
+        "end": 153,
+        "label": "EMAIL",
+        "text": "chris.stokley@enron.com"
+      },
+      {
+        "start": 304,
+        "end": 322,
+        "label": "EMAIL",
+        "text": "KAlmeida@caiso.com"
+      },
+      {
+        "start": 1293,
+        "end": 1323,
+        "label": "EMAIL",
+        "text": "9169812000.1151268@pagenet.net"
+      },
+      {
+        "start": 1341,
+        "end": 1359,
+        "label": "EMAIL",
+        "text": "kalmeida@caiso.com"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 187,
+        "end": 199,
+        "label": "ORG",
+        "text": "Mime-Version"
+      },
+      {
+        "start": 288,
+        "end": 295,
+        "label": "PERSON",
+        "text": "Almeida"
+      },
+      {
+        "start": 297,
+        "end": 302,
+        "label": "PERSON",
+        "text": "Keoni"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 1159,
+        "end": 1168,
+        "text": "September",
+        "label": "DATE",
+        "score": 0.6151761412620544
+      },
+      {
+        "start": 1183,
+        "end": 1196,
+        "text": "Keoni Almeida",
+        "label": "PERSON",
+        "score": 0.5079357624053955
+      }
+    ]
+  },
+  {
+    "id": 124910,
+    "text_preview": "Message-ID: <27819143.1075853689038.JavaMail.evans@thyme> Date: Wed, 21 Jun 2000 04:58:00 -0700 (PDT) From: chris.germany@enron.com To: thomas.engel@enron.com Subject: Transport Deal Mime-Version: 1.0",
+    "gold": [
+      {
+        "start": 108,
+        "end": 131,
+        "label": "EMAIL",
+        "text": "chris.germany@enron.com"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "label": "EMAIL",
+        "text": "thomas.engel@enron.com"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "label": "DATE",
+        "text": "21 Jun 2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 304,
+        "end": 316,
+        "label": "PERSON",
+        "text": "Thomas Engel"
+      },
+      {
+        "start": 556,
+        "end": 576,
+        "label": "ORG",
+        "text": "Receipt Interconnect"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 108,
+        "end": 121,
+        "text": "chris.germany",
+        "label": "PERSON",
+        "score": 0.46108144521713257
+      },
+      {
+        "start": 284,
+        "end": 297,
+        "text": "Chris Germany",
+        "label": "PERSON",
+        "score": 0.5837765336036682
+      },
+      {
+        "start": 304,
+        "end": 316,
+        "text": "Thomas Engel",
+        "label": "PERSON",
+        "score": 0.7144829630851746
+      }
+    ]
+  },
+  {
+    "id": 403283,
+    "text_preview": "Message-ID: <10142547.1075846737160.JavaMail.evans@thyme> Date: Wed, 10 May 2000 11:22:00 -0700 (PDT) From: susan.scott@enron.com To: david.foti@enron.com Subject: Re: WT-1 Electric Service Agreement ",
+    "gold": [
+      {
+        "start": 108,
+        "end": 129,
+        "label": "EMAIL",
+        "text": "susan.scott@enron.com"
+      },
+      {
+        "start": 134,
+        "end": 154,
+        "label": "EMAIL",
+        "text": "david.foti@enron.com"
+      },
+      {
+        "start": 204,
+        "end": 224,
+        "label": "EMAIL",
+        "text": "rich.jolly@enron.com"
+      },
+      {
+        "start": 323,
+        "end": 343,
+        "label": "EMAIL",
+        "text": "rich.jolly@enron.com"
+      },
+      {
+        "start": 909,
+        "end": 919,
+        "label": "DATE",
+        "text": "05/10/2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 81,
+        "end": 89,
+        "label": "PERSON",
+        "text": "11:22:00"
+      },
+      {
+        "start": 225,
+        "end": 237,
+        "label": "ORG",
+        "text": "Mime-Version"
+      },
+      {
+        "start": 352,
+        "end": 365,
+        "label": "PERSON",
+        "text": "Susan Scott\nX"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 108,
+        "end": 119,
+        "text": "susan.scott",
+        "label": "PERSON",
+        "score": 0.6603604555130005
+      },
+      {
+        "start": 352,
+        "end": 363,
+        "text": "Susan Scott",
+        "label": "PERSON",
+        "score": 0.9110234379768372
+      },
+      {
+        "start": 370,
+        "end": 380,
+        "text": "David Foti",
+        "label": "PERSON",
+        "score": 0.8752552270889282
+      }
+    ]
+  },
+  {
+    "id": 293966,
+    "text_preview": "Message-ID: <18212904.1075858229814.JavaMail.evans@thyme> Date: Wed, 7 Jun 2000 11:30:00 -0700 (PDT) From: phillip.love@enron.com To: delma.salazar@enron.com Subject: 0003-0001 OAs as of 4/2000 GL Mim",
+    "gold": [
+      {
+        "start": 107,
+        "end": 129,
+        "label": "EMAIL",
+        "text": "phillip.love@enron.com"
+      },
+      {
+        "start": 134,
+        "end": 157,
+        "label": "EMAIL",
+        "text": "delma.salazar@enron.com"
+      },
+      {
+        "start": 515,
+        "end": 525,
+        "label": "DATE",
+        "text": "06/07/2000"
+      },
+      {
+        "start": 577,
+        "end": 587,
+        "label": "DATE",
+        "text": "05/12/2000"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "label": "DATE",
+        "text": "7 Jun 2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 167,
+        "end": 176,
+        "label": "DATE",
+        "text": "0003-0001"
+      },
+      {
+        "start": 319,
+        "end": 332,
+        "label": "PERSON",
+        "text": "Delma Salazar"
+      },
+      {
+        "start": 358,
+        "end": 404,
+        "label": "ORG",
+        "text": "\\Phillip_Love_Dec2000\\Notes Folders\\Discussion"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 298,
+        "end": 312,
+        "text": "Phillip M Love",
+        "label": "PERSON",
+        "score": 0.6936182379722595
+      },
+      {
+        "start": 319,
+        "end": 332,
+        "text": "Delma Salazar",
+        "label": "PERSON",
+        "score": 0.5402279496192932
+      },
+      {
+        "start": 489,
+        "end": 503,
+        "text": "Phillip M Love",
+        "label": "PERSON",
+        "score": 0.711657702922821
+      }
+    ]
+  },
+  {
+    "id": 478830,
+    "text_preview": "Message-ID: <14840674.1075860237113.JavaMail.evans@thyme> Date: Thu, 13 Apr 2000 02:42:00 -0700 (PDT) From: cynthia.harkness@enron.com To: mark.taylor@enron.com Subject: Leona Tan Mime-Version: 1.0 Co",
+    "gold": [
+      {
+        "start": 108,
+        "end": 134,
+        "label": "EMAIL",
+        "text": "cynthia.harkness@enron.com"
+      },
+      {
+        "start": 139,
+        "end": 160,
+        "label": "EMAIL",
+        "text": "mark.taylor@enron.com"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "label": "DATE",
+        "text": "13 Apr 2000"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 170,
+        "end": 192,
+        "label": "PERSON",
+        "text": "Leona Tan\nMime-Version"
+      },
+      {
+        "start": 281,
+        "end": 299,
+        "label": "PERSON",
+        "text": "Cynthia Harkness\nX"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "label": "PERSON",
+        "text": "Mark Taylor"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 139,
+        "end": 150,
+        "text": "mark.taylor",
+        "label": "PERSON",
+        "score": 0.6145108938217163
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "text": "Leona Tan",
+        "label": "PERSON",
+        "score": 0.7518686652183533
+      },
+      {
+        "start": 281,
+        "end": 297,
+        "text": "Cynthia Harkness",
+        "label": "PERSON",
+        "score": 0.6079541444778442
+      }
+    ]
+  },
+  {
+    "id": 295428,
+    "text_preview": "Message-ID: <22170097.1075862178026.JavaMail.evans@thyme> Date: Fri, 9 Nov 2001 13:36:17 -0800 (PST) From: m..love@enron.com To: stevebonilla@yahoo.com Subject: RE: Hello Mime-Version: 1.0 Content-Typ",
+    "gold": [
+      {
+        "start": 107,
+        "end": 124,
+        "label": "EMAIL",
+        "text": "m..love@enron.com"
+      },
+      {
+        "start": 129,
+        "end": 151,
+        "label": "EMAIL",
+        "text": "stevebonilla@yahoo.com"
+      },
+      {
+        "start": 351,
+        "end": 373,
+        "label": "EMAIL",
+        "text": "stevebonilla@yahoo.com"
+      },
+      {
+        "start": 778,
+        "end": 800,
+        "label": "EMAIL",
+        "text": "stevebonilla@yahoo.com"
+      },
+      {
+        "start": 2100,
+        "end": 2124,
+        "label": "EMAIL",
+        "text": "Phillip.M.Love@ENRON.com"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 64,
+        "end": 79,
+        "label": "DATE",
+        "text": "Fri, 9 Nov 2001"
+      },
+      {
+        "start": 278,
+        "end": 292,
+        "label": "PERSON",
+        "text": "Phillip M. </O"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "label": "ORG",
+        "text": "ENRON/OU"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 129,
+        "end": 141,
+        "text": "stevebonilla",
+        "label": "PERSON",
+        "score": 0.4319121539592743
+      },
+      {
+        "start": 272,
+        "end": 288,
+        "text": "Love, Phillip M.",
+        "label": "PERSON",
+        "score": 0.45876288414001465
+      },
+      {
+        "start": 336,
+        "end": 349,
+        "text": "Steve Bonilla",
+        "label": "PERSON",
+        "score": 0.8952115178108215
+      }
+    ]
+  },
+  {
+    "id": 137822,
+    "text_preview": "Message-ID: <23520008.1075852220995.JavaMail.evans@thyme> Date: Mon, 15 Oct 2001 15:11:42 -0700 (PDT) From: orderdetails@buy.com To: dgiron@enron.com Subject: Your buy.com order is on its way Mime-Ver",
+    "gold": [
+      {
+        "start": 108,
+        "end": 128,
+        "label": "EMAIL",
+        "text": "orderdetails@buy.com"
+      },
+      {
+        "start": 133,
+        "end": 149,
+        "label": "EMAIL",
+        "text": "dgiron@enron.com"
+      },
+      {
+        "start": 294,
+        "end": 314,
+        "label": "EMAIL",
+        "text": "orderdetails@buy.com"
+      },
+      {
+        "start": 328,
+        "end": 344,
+        "label": "EMAIL",
+        "text": "dgiron@enron.com"
+      },
+      {
+        "start": 699,
+        "end": 709,
+        "label": "DATE",
+        "text": "10/12/2001"
+      }
+    ],
+    "spacy_errors": [
+      {
+        "start": 402,
+        "end": 408,
+        "label": "PERSON",
+        "text": "Darron"
+      },
+      {
+        "start": 492,
+        "end": 498,
+        "label": "PERSON",
+        "text": "Darron"
+      },
+      {
+        "start": 571,
+        "end": 579,
+        "label": "MONEY",
+        "text": "11695228"
+      }
+    ],
+    "gliner_errors": [
+      {
+        "start": 133,
+        "end": 139,
+        "text": "dgiron",
+        "label": "PERSON",
+        "score": 0.5661250352859497
+      },
+      {
+        "start": 492,
+        "end": 498,
+        "text": "Darron",
+        "label": "PERSON",
+        "score": 0.7363338470458984
+      },
+      {
+        "start": 699,
+        "end": 709,
+        "text": "10/12/2001",
+        "label": "DATE",
+        "score": 0.7063018679618835
+      }
+    ]
+  }
+]

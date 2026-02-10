@@ -1,95 +1,104 @@
 {
-    "throughput_docs_per_second": 0.613772744675811,
-    "metrics": {
-        "spaCy": {
-            "PERSON": {
-                "precision": 0.0001825150574922431,
-                "recall": 0.21739130434782608,
-                "f1": 0.00036472390400466844
-            },
-            "ORG": {
-                "precision": 3.8590668776289896e-05,
-                "recall": 0.05555555555555555,
-                "f1": 7.712776213798157e-05
-            },
-            "DATE": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "MONEY": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "EMAIL": {
-                "precision": 0,
-                "recall": 0.0,
-                "f1": 0
-            },
-            "PRODUCT": {
-                "precision": 0,
-                "recall": 0,
-                "f1": 0
-            },
-            "ERROR_CODE": {
-                "precision": 0,
-                "recall": 0.0,
-                "f1": 0
-            }
+  "metrics": [
+    {
+      "model": "spaCy (en_core_web_lg)",
+      "class_metrics": {
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0
         },
-        "GLiNER": {
-            "PERSON": {
-                "precision": 0.24210526315789474,
-                "recall": 1.0,
-                "f1": 0.38983050847457623
-            },
-            "ORG": {
-                "precision": 0.06854838709677419,
-                "recall": 0.9444444444444444,
-                "f1": 0.12781954887218044
-            },
-            "DATE": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "MONEY": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "EMAIL": {
-                "precision": 0.0,
-                "recall": 0.0,
-                "f1": 0
-            },
-            "PRODUCT": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "ERROR_CODE": {
-                "precision": 0.2857142857142857,
-                "recall": 1.0,
-                "f1": 0.4444444444444445
-            }
+        "ORG": {
+          "precision": 0.2,
+          "recall": 0.6095,
+          "f1": 0.3012
+        },
+        "EMAIL": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "DATE": {
+          "precision": 0.1562,
+          "recall": 0.3695,
+          "f1": 0.2195
+        },
+        "MONEY": {
+          "precision": 0.4261,
+          "recall": 0.5282,
+          "f1": 0.4717
+        },
+        "PRODUCT": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0
+        },
+        "ERROR_CODE": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
         }
+      },
+      "throughput_docs_sec": 8.59,
+      "total_time": 11.64,
+      "doc_count": 100
     },
-    "schema_evolution": {
-        "gliner_adaptation_time_min": 0.5,
-        "spacy_adaptation_time_min": 240,
-        "new_labels_evaluation": {
-            "PRODUCT": {
-                "precision": 0.0,
-                "recall": 0,
-                "f1": 0
-            },
-            "ERROR_CODE": {
-                "precision": 0.2857142857142857,
-                "recall": 1.0,
-                "f1": 0.4444444444444445
-            }
+    {
+      "model": "GLiNER (small-v2.1)",
+      "class_metrics": {
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0
+        },
+        "ORG": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "EMAIL": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "DATE": {
+          "precision": 0.2727,
+          "recall": 0.0203,
+          "f1": 0.0379
+        },
+        "MONEY": {
+          "precision": 0.3529,
+          "recall": 0.0423,
+          "f1": 0.0755
+        },
+        "PRODUCT": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0
+        },
+        "ERROR_CODE": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
         }
+      },
+      "throughput_docs_sec": 1.16,
+      "total_time": 86.21,
+      "doc_count": 100
     }
+  ],
+  "test_info": {
+    "doc_count": 100,
+    "distribution": {
+      "EMAIL": 1456,
+      "DATE": 295,
+      "ORG": 694,
+      "MONEY": 142
+    }
+  },
+  "system": {
+    "cpu": "linux_x64 (4 cores)",
+    "ram": "15.6 GB",
+    "gpu": false
+  }
 }

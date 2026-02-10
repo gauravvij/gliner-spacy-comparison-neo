@@ -1,0 +1,9 @@
+
+    ANNOTATION GUIDELINES:
+    1. PERSON: Full names, first names, or last names of individuals. Exclude titles like Mr./Ms.
+    2. ORG: Companies, agencies, institutions. (e.g., Enron, FERC, Dynegy).
+    3. DATE: Specific days, months, years, or relative dates (e.g., 'yesterday', 'next Friday').
+    4. EMAIL: Standard user@domain.com format.
+    5. MONEY: Currency symbols followed by numbers or text like '50 million dollars'.
+    6. Span matching: Exact character offsets (start inclusive, end exclusive).
+    

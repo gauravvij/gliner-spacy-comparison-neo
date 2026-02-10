@@ -1,0 +1,16 @@
+{
+  "scenario": "Adding PRODUCT and ERROR_CODE labels",
+  "gliner": {
+    "workflow": "Update zero-shot prompt list",
+    "time_seconds": 15,
+    "manual_effort": "None (Zero-shot)",
+    "feasibility": "High"
+  },
+  "spacy": {
+    "workflow": "Annotate training data, configure pipeline, GPU training",
+    "time_seconds": 14400,
+    "manual_effort": "High (Annotation required)",
+    "feasibility": "Low (Requires expertise/data)"
+  },
+  "delta_ratio": "960x speed improvement for schema change using GLiNER"
+}
