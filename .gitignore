@@ -13,4 +13,5 @@ __pycache__/
 *.pyc
 
 # Local secrets
-.env
+blog_post.md
+reddit_post.md
